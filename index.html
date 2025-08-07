@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الة حاسبة</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<div class="calculator">
+
+   <h2>الة حاسبة بسيطة</h2>
+
+   <div class="inputs">
+             <input type="number" id="num1" placeholder="الرقم الاول" required>
+      <select id="operation">
+         <option value="+">+</option>
+         <option value="-">-</option>
+         <option value="x">x</option>
+         <option value="/">/</option>
+      </select>
+              <input type="number" id="num2" placeholder="الرقم الثاني" required>
+      </div>
+
+      <button onclick="calculate()">احسب</button>
+   
+</div>
+<script src="./scrpt.js"></script>
+</body>
+</html>
